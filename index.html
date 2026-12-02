@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Автозапчасти для обслуживания автомобиля. Каталог, характеристики и учебная заявка.">
+  <title>Автозапчасти — Гараж №7</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/theme-redline.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/pricing.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link button" href="#main-content">К основному содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="index.html">Гараж №7</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="catalog-motor.html">Мотор</a></li><li><a href="catalog-suspension.html">Подвеска</a></li><li><a href="catalog-body.html">Кузов</a></li><li><a href="order.html">Заявка</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="container" tabindex="-1">
+    <section class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Магазин автозапчастей</p>
+        <h1>Запчасти для вашего авто</h1>
+        <p>Фильтры, свечи, тормозные детали и расходники. Сверьте артикул и характеристики перед заказом.</p>
+        <a class="button button--lime" href="catalog.html">Открыть каталог</a>
+      </div>
+      <div class="hero__visual">
+        <picture>
+          <source type="image/webp" srcset="images/products/brake-disc-320.webp 320w, images/products/brake-disc-480.webp 480w, images/products/brake-disc-720.webp 720w" sizes="(min-width: 1264px) 558px, (min-width: 768px) 47vw, calc(100vw - 2rem)">
+          <img src="images/products/brake-disc-480.jpg" width="480" height="360" alt="" fetchpriority="high">
+        </picture>
+      </div>
+    </section>
+
+    <section id="popular" class="section">
+      <div class="section-heading">
+        <h2>Популярные запчасти</h2>
+        <p>Детали для обслуживания и ремонта. Фото иллюстрируют тип запчасти.</p>
+      </div>
+      <div class="products-grid">
+      <article class="product-card" data-product-id="brake-disc">
+        <picture>
+          <source type="image/webp" srcset="images/products/brake-disc-320.webp 320w, images/products/brake-disc-480.webp 480w, images/products/brake-disc-720.webp 720w" sizes="(min-width: 1264px) 384px, (min-width: 1024px) calc((100vw - 7rem) / 3), (min-width: 768px) calc((100vw - 4.25rem) / 2), calc(100vw - 2rem)">
+          <img class="product-card__image" src="images/products/brake-disc-480.jpg" width="480" height="360" alt="Серебристый вентилируемый тормозной диск с крепёжными отверстиями" loading="lazy" decoding="async">
+        </picture>
+        <div class="product-card__body">
+          <p class="eyebrow">Тормозная система</p>
+          <h3 class="product-card__title"><a href="product.html?id=brake-disc">Тормозной диск Bosch</a></h3>
+          <p class="product-card__description">Тормозной диск взаимодействует с тормозными колодками и помогает замедлять автомобиль.</p>
+          <p class="product-card__article">Артикул 0986479A10</p>
+          <p class="product-card__price">4 050 ₽ <del class="old-price">4 500 ₽</del></p>
+          <div class="button-row">
+            <button class="button button--secondary" type="button" data-quick-order="brake-disc" aria-label="Быстрая заявка — Тормозной диск Bosch" hidden>Быстрая заявка</button>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product-id="oil-filter">
+        <picture>
+          <source type="image/webp" srcset="images/products/oil-filter-320.webp 320w, images/products/oil-filter-480.webp 480w, images/products/oil-filter-720.webp 720w" sizes="(min-width: 1264px) 384px, (min-width: 1024px) calc((100vw - 7rem) / 3), (min-width: 768px) calc((100vw - 4.25rem) / 2), calc(100vw - 2rem)">
+          <img class="product-card__image" src="images/products/oil-filter-480.jpg" width="480" height="360" alt="Цилиндрический масляный фильтр с жёлтым складчатым элементом" loading="lazy" decoding="async">
+        </picture>
+        <div class="product-card__body">
+          <p class="eyebrow">Фильтры</p>
+          <h3 class="product-card__title"><a href="product.html?id=oil-filter">Масляный фильтр MANN-FILTER</a></h3>
+          <p class="product-card__description">Масляный фильтр задерживает загрязнения в моторном масле и помогает поддерживать чистоту системы смазки двигателя.</p>
+          <p class="product-card__article">Артикул W 712/95</p>
+          <p class="product-card__price">850 ₽</p>
+          <div class="button-row">
+            <button class="button button--secondary" type="button" data-quick-order="oil-filter" aria-label="Быстрая заявка — Масляный фильтр MANN-FILTER" hidden>Быстрая заявка</button>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product-id="engine-oil">
+        <picture>
+          <source type="image/webp" srcset="images/products/engine-oil-320.webp 320w, images/products/engine-oil-480.webp 480w, images/products/engine-oil-720.webp 720w" sizes="(min-width: 1264px) 384px, (min-width: 1024px) calc((100vw - 7rem) / 3), (min-width: 768px) calc((100vw - 4.25rem) / 2), calc(100vw - 2rem)">
+          <img class="product-card__image" src="images/products/engine-oil-480.jpg" width="480" height="360" alt="Канистра моторного масла Castrol GTX с красной крышкой" loading="lazy" decoding="async">
+        </picture>
+        <div class="product-card__body">
+          <p class="eyebrow">Масла и жидкости</p>
+          <h3 class="product-card__title"><a href="product.html?id=engine-oil">Моторное масло LIQUI MOLY Top Tec 4200</a></h3>
+          <p class="product-card__description">Моторное масло предназначено для двигателей, которым подходят его вязкость и необходимые допуски.</p>
+          <p class="product-card__article">Артикул Top Tec 4200</p>
+          <p class="product-card__price">5 500 ₽</p>
+          <div class="button-row">
+            <button class="button button--secondary" type="button" data-quick-order="engine-oil" aria-label="Быстрая заявка — Моторное масло LIQUI MOLY Top Tec 4200" hidden>Быстрая заявка</button>
+          </div>
+        </div>
+      </article>
+      </div>
+      <div id="quick-status" class="notice section" role="status"></div>
+    </section>
+
+    <section id="advantages" class="section">
+      <div class="section-heading"><h2>Как выбрать запчасть</h2></div>
+      <div class="product-benefits__grid">
+        <article class="benefit-card"><h3>Найдите нужную категорию</h3><p>Отфильтруйте каталог по группе деталей и цене.</p></article>
+        <article class="benefit-card"><h3>Сверьте артикул</h3><p>Проверьте артикул по каталогу производителя для вашей модели автомобиля.</p></article>
+        <article class="benefit-card"><h3>Оставьте заявку</h3><p>Выберите товар и укажите, что нужно уточнить.</p></article>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Как рассчитана цена</h2>
+      <p class="product-output"></p>
+      <p class="js-message field-hint"></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <section>
+        <a class="footer-brand" href="index.html"><span class="footer-mark">R</span><span>ГАРАЖ №7</span></a>
+        <p class="footer-description">Индивидуальный подход к автомобильному стилю. Создаём проекты, которые выделяются на дороге.</p>
+      </section>
+      <section>
+        <h2 class="footer-title">Навигация</h2>
+        <nav class="footer-navigation" aria-label="Навигация в подвале">
+          <a href="index.html">Главная</a><a href="catalog.html">Каталог</a>
+          <a href="catalog-motor.html">Мотор</a><a href="catalog-suspension.html">Подвеска</a>
+          <a href="catalog-body.html">Кузов</a><a href="contacts.html">О нас</a>
+          <a href="compare.html">Сравнение</a><a href="order.html">Заявка</a>
+        </nav>
+      </section>
+      <section>
+        <h2 class="footer-title">Контакты</h2>
+        <ul class="footer-contacts">
+          <li><span class="footer-contact-label">Адрес</span><span>Новомещерский проезд, 5с1</span></li>
+          <li><span class="footer-contact-label">Телефон</span><a href="tel:+79037935774">+7 (903) 793-57-74</a></li>
+          <li><span class="footer-contact-label">Режим работы</span><span>Ежедневно с 08:00 до 20:00</span></li>
+          <li><span class="footer-contact-label">Email</span><a href="mailto:info@redline-motorworks.ru">info@redline-motorworks.ru</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="container footer-bottom"><p>© 2026 ГАРАЖ №7. Все права защищены.</p></div>
+  </footer>
+
+  <dialog id="order-dialog" aria-labelledby="order-dialog-title">
+    <h2 id="order-dialog-title">Быстрая заявка</h2>
+    <p id="quick-product"></p>
+    <form id="quick-form" class="order-form">
+      <div class="form-field">
+        <label for="quick-name">Имя</label>
+        <input id="quick-name" name="name" autocomplete="given-name" minlength="2" maxlength="100" required autofocus>
+      </div>
+      <div class="form-field">
+        <label for="quick-email">Электронная почта</label>
+        <input id="quick-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <label class="check-label">
+        <input type="checkbox" name="consent" required>
+        Согласен на обработку данных в учебной форме
+      </label>
+      <div class="button-row">
+        <button class="button" type="submit">Подтвердить</button>
+        <button class="button button--secondary" type="button" data-close-order>Закрыть</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

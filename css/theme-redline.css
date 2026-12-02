@@ -1,0 +1,91 @@
+
+:root {
+  color-scheme: dark;
+  --ink: #f5f3f8;
+  --muted: #a4a1ad;
+  --brand: #8b35f0;
+  --brand-deep: #7025cb;
+  --lime: #d6b5ff;
+  --paper: #101014;
+  --white: #19191f;
+  --line: rgba(255,255,255,.11);
+  --control-line: #4a4552;
+  --focus: #c496ff;
+}
+
+body, .site-footer { background: var(--paper); color: var(--ink); }
+.site-header, .site-footer, .panel, .benefit-card, .contact-card, .contact-info-panel,
+.order-panel, .order-summary, .catalog-filters, .product-card, .faq-item, .table-wrapper {
+  background: var(--white);
+}
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.site-logo { color: var(--ink); text-transform: uppercase; letter-spacing: .07em; }
+.site-logo::before { background: var(--brand); border-radius: 0; transform: skew(-8deg); }
+.site-nav a { color: #c8c5ce; text-transform: uppercase; letter-spacing: .055em; font-size: .82rem; }
+.site-nav a:hover { background: #312044; }
+.site-nav a[aria-current="page"] { color: white; background: #312044; }
+.hero { min-height: 34rem; grid-template-columns: minmax(0,1fr); position: relative; isolation: isolate; background: #101014; }
+.hero::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,rgba(12,12,16,.98) 0%,rgba(12,12,16,.78) 46%,rgba(12,12,16,.08) 100%),url("../images/Nissan_s15_tuning.webp") center 56%/cover; }
+.hero__content { min-height: 34rem; }
+.hero__visual { display:none; }
+.hero__content h1 { max-width: 10ch; font-size:clamp(3.5rem,10vw,7.5rem); text-transform:uppercase; }
+.hero__content .eyebrow, .eyebrow { color:#b778ff; letter-spacing:.18em; }
+.hero__content p:not(.eyebrow) { color:#d0cdd6; }
+.button { border-radius:2px; text-transform:uppercase; letter-spacing:.05em; }
+.button--lime { border-color:var(--brand); background:var(--brand); color:white; }
+.button--lime:hover, .button:hover { border-color:#7025cb; background:#7025cb; color:white; }
+.button--secondary { background:transparent; color:#d7b9ff; }
+.button[aria-pressed="true"] { background:#5d249c; color:white; }
+.product-card, .contact-card, .panel, .benefit-card, .order-panel, .order-summary, .catalog-filters, .faq-item {
+  border-radius:2px;
+  border-color:rgba(255,255,255,.11);
+  background:linear-gradient(145deg,#1e1b25,#17151e 78%);
+}
+.product-card:hover, .benefit-card:hover, .contact-card:hover { border-color:rgba(166,92,255,.55); transform:translateY(-4px); }
+.product-card picture { background:#101014; }
+.product-card__image { object-fit:cover; }
+.product-card__body { border-color:var(--line); }
+.product-card__title a, .site-logo { color:var(--ink); }
+.product-card__title a:hover { color:#d6b5ff; }
+.product-card__price, .product-intro__price, .calculator output { color:#d6b5ff; }
+.hero .button:focus-visible { outline-color:var(--focus); }
+a, .contact-card a, .site-footer a { color:#d6b5ff; }
+a:hover, .site-footer a:hover { color:white; }
+input:not([type=checkbox]), select, textarea { background:#1c1b22; color:white; border-color:#393541; border-radius:2px; }
+input::placeholder, textarea::placeholder { color:#aaa0b9; }
+input:focus, select:focus, textarea:focus { border-color:#a65cff; }
+.spec-table thead, .spec-table tbody th { background:#202027; }
+th, td { border-color:var(--line); }
+.site-footer { padding-block:2rem; border-top:1px solid var(--line); }
+.site-footer__inner { display:grid; grid-template-columns:1fr; gap:1.6rem; }
+.footer-brand { display:inline-flex; align-items:center; gap:.65rem; color:var(--ink); font-weight:850; text-decoration:none; text-transform:uppercase; letter-spacing:.07em; }
+.footer-mark { display:grid; place-items:center; width:2.25rem; height:2.25rem; background:var(--brand); color:white; font-size:1.5rem; font-weight:900; transform:skew(-8deg); }
+.footer-description { max-width:24rem; margin-top:.8rem; color:var(--muted); }
+.footer-title { color:#b778ff; font-size:.8rem; letter-spacing:.16em; text-transform:uppercase; }
+.footer-navigation { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.25rem .8rem; margin-top:.7rem; }
+.footer-navigation a { display:flex; align-items:center; min-height:2.75rem; }
+.footer-contacts { display:grid; gap:.6rem; padding:0; margin:.7rem 0 0; list-style:none; }
+.footer-contacts li { display:grid; gap:.15rem; color:var(--ink); }
+.footer-contact-label { color:var(--muted); font-size:.78rem; }
+.footer-bottom { padding-top:1rem; margin-top:1rem; border-top:1px solid var(--line); color:var(--muted); font-size:.8rem; }
+.page-hero { background:radial-gradient(ellipse at 78% 25%,rgba(139,53,240,.2),transparent 36%),linear-gradient(130deg,#15131b,#101014 60%); }
+.map-frame { width:100%; min-height:26rem; border:1px solid rgba(166,92,255,.35); background:#19191f; }
+@media (min-width:48rem) {
+ .hero, .hero__content { min-height:38rem; }
+ .hero__content { width:min(100%,var(--content)); margin-inline:auto; }
+ .site-footer__inner { grid-template-columns:1fr 1fr; align-items:start; }
+}
+@media (min-width:64rem) {
+ .site-footer__inner { grid-template-columns:1fr 1fr 1fr; }
+}
+@media (prefers-reduced-motion:reduce) {
+ *,*::before,*::after { scroll-behavior:auto!important; transition-duration:.01ms!important; animation-duration:.01ms!important; animation-iteration-count:1!important; }
+}
+.hero__content h1 { color: #f5f3f8; }
+.product-intro__availability { color: #d6b5ff; }
+a.button, a.button:visited { color: #fff; }
+.button { color: #fff; }

@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог тормозных деталей, фильтров, свечей и расходных материалов.">
+  <title>Каталог — Гараж №7</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/theme-redline.css">
+  <noscript><style>#filters-panel, #catalog-tools { display: none; } .catalog-layout { grid-template-columns: minmax(0, 1fr); }</style></noscript>
+  <script src="js/data.js" defer></script>
+  <script src="js/pricing.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/compare.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link button" href="#main-content">К основному содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="index.html">Гараж №7</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a href="catalog-motor.html">Мотор</a></li><li><a href="catalog-suspension.html">Подвеска</a></li><li><a href="catalog-body.html">Кузов</a></li><li><a href="order.html">Заявка</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="container" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Каталог</span>
+    </nav>
+    <div class="page-heading">
+      <h1>Запчасти с характером</h1>
+      <p>Выберите раздел: детали для мотора, подвески или кузова.</p>
+      <nav class="button-row section" aria-label="Разделы каталога"><a class="button button--secondary" href="catalog-motor.html">Мотор</a><a class="button button--secondary" href="catalog-suspension.html">Подвеска</a><a class="button button--secondary" href="catalog-body.html">Кузов</a></nav>
+    </div>
+    <div id="quick-status" class="notice" role="status"></div>
+    <div class="catalog-layout">
+      <aside id="filters-panel">
+        <details class="catalog-filters">
+          <summary>Фильтры каталога</summary>
+          <form id="filters-form" class="filters-form">
+            <fieldset>
+              <legend>Категория</legend>
+                <label class="check-label"><input type="checkbox" name="category" value="Тормозная система">Тормозная система</label>
+                <label class="check-label"><input type="checkbox" name="category" value="Фильтры">Фильтры</label>
+                <label class="check-label"><input type="checkbox" name="category" value="Система зажигания">Система зажигания</label>
+                <label class="check-label"><input type="checkbox" name="category" value="Стеклоочистители">Стеклоочистители</label>
+                <label class="check-label"><input type="checkbox" name="category" value="Масла и жидкости">Масла и жидкости</label>
+            </fieldset>
+            <fieldset>
+              <legend>Цена в рублях</legend>
+              <div class="form-field"><label for="price-from">От</label><input id="price-from" type="number" min="0" step="0.01" inputmode="decimal"></div>
+              <div class="form-field"><label for="price-to">До</label><input id="price-to" type="number" min="0" step="0.01" inputmode="decimal"></div>
+            </fieldset>
+            <div class="button-row">
+              <button class="button" type="submit">Применить</button>
+              <button class="button button--secondary" type="reset">Сбросить</button>
+            </div>
+          </form>
+        </details>
+      </aside>
+      <section class="catalog-products">
+        <div class="section-heading"><h2>Товары</h2></div>
+        <div id="catalog-tools">
+          <div class="catalog-tools">
+            <div class="form-field">
+              <label for="catalog-search">Поиск по названию или артикулу</label>
+              <input type="search" id="catalog-search" placeholder="Например, BKR6E">
+            </div>
+            <div class="form-field">
+              <label for="catalog-sort">Сортировка</label>
+              <select id="catalog-sort">
+                <option value="default">Порядок каталога</option>
+                <option value="price-asc">Сначала дешевле</option>
+                <option value="price-desc">Сначала дороже</option>
+                <option value="title">По названию</option>
+              </select>
+            </div>
+          </div>
+          <div class="button-row compare-bar">
+            <button type="button" id="favorites-view" class="button button--secondary" aria-pressed="false">Избранное <span id="favorites-count" class="button-count"></span></button>
+            <button type="button" id="compare-open" class="button button--secondary" disabled>Сравнить <span id="compare-count" class="button-count"></span></button>
+            <button type="button" id="compare-clear" class="button button--secondary" hidden>Очистить сравнение</button>
+          </div>
+          <p class="field-hint">Для сравнения отметьте от двух до трёх товаров.</p>
+          <p id="catalog-action-status" class="notice" role="status"></p>
+        </div>
+        <p id="catalog-results" class="catalog-results" role="status">Найдено товаров: 6</p>
+        <p id="catalog-empty" class="empty-state" hidden>Подходящих товаров нет. Измените параметры или сбросьте фильтры.</p>
+        <div id="catalog-grid" class="products-grid">
+      <article class="product-card" data-product-id="brake-disc">
+        <picture>
+          <source type="image/webp" srcset="images/products/brake-disc-320.webp 320w, images/products/brake-disc-480.webp 480w, images/products/brake-disc-720.webp 720w" sizes="(min-width: 1248px) 296px, (min-width: 1024px) calc((100vw - 22rem) / 2), (min-width: 768px) calc((100vw - 4.25rem) / 2), calc(100vw - 2rem)">
+          <img class="product-card__image" src="images/products/brake-disc-480.jpg" width="480" height="360" alt="Серебристый вентилируемый тормозной диск с крепёжными отверстиями" fetchpriority="high">
+        </picture>
+        <div class="product-card__body">
+          <p class="eyebrow">Тормозная система</p>
+          <h3 class="product-card__title"><a href="product.html?id=brake-disc">Тормозной диск Bosch</a></h3>
+          <p class="product-card__description">Тормозной диск взаимодействует с тормозными колодками и помогает замедлять автомобиль.</p>
+          <p class="product-card__article">Артикул 0986479A10</p>
+          <p class="product-card__price">4 050 ₽ <del class="old-price">4 500 ₽</del></p>
+          <div class="button-row">
+            <button class="button button--secondary" type="button" data-quick-order="brake-disc" aria-label="Быстрая заявка — Тормозной диск Bosch" hidden>Быстрая заявка</button>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product-id="oil-filter">
+        <picture>
+          <source type="image/webp" srcset="images/products/oil-filter-320.webp 320w, images/products/oil-filter-480.webp 480w, images/products/oil-filter-720.webp 720w" sizes="(min-width: 1248px) 296px, (min-width: 1024px) calc((100vw - 22rem) / 2), (min-width: 768px) calc((100vw - 4.25rem) / 2), calc(100vw - 2rem)">
+          <img class="product-card__image" src="images/products/oil-filter-480.jpg" width="480" height="360" alt="Цилиндрический масляный фильтр с жёлтым складчатым элементом" loading="lazy" decoding="async">
+        </picture>
+        <div class="product-card__body">
+          <p class="eyebrow">Фильтры</p>
+          <h3 class="product-card__title"><a href="product.html?id=oil-filter">Масляный фильтр MANN-FILTER</a></h3>
+          <p class="product-card__description">Масляный фильтр задерживает загрязнения в моторном масле и помогает поддерживать чистоту системы смазки двигателя.</p>
+          <p class="product-card__article">Артикул W 712/95</p>
+          <p class="product-card__price">850 ₽</p>
+          <div class="button-row">
+            <button class="button button--secondary" type="button" data-quick-order="oil-filter" aria-label="Быстрая заявка — Масляный фильтр MANN-FILTER" hidden>Быстрая заявка</button>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product-id="spark-plug">
+        <picture>
+          <source type="image/webp" srcset="images/products/spark-plug-320.webp 320w, images/products/spark-plug-480.webp 480w, images/products/spark-plug-720.webp 720w" sizes="(min-width: 1248px) 296px, (min-width: 1024px) calc((100vw - 22rem) / 2), (min-width: 768px) calc((100vw - 4.25rem) / 2), calc(100vw - 2rem)">
+          <img class="product-card__image" src="images/products/spark-plug-480.jpg" width="480" height="360" alt="Свеча зажигания с белым изолятором и резьбовым корпусом" loading="lazy" decoding="async">
+        </picture>
+        <div class="product-card__body">
+          <p class="eyebrow">Система зажигания</p>
+          <h3 class="product-card__title"><a href="product.html?id=spark-plug">Свеча зажигания NGK</a></h3>
+          <p class="product-card__description">Свеча зажигания создаёт искру для воспламенения топливовоздушной смеси в бензиновом двигателе.</p>
+          <p class="product-card__article">Артикул BKR6E</p>
+          <p class="product-card__price">450 ₽</p>
+          <div class="button-row">
+            <button class="button button--secondary" type="button" data-quick-order="spark-plug" aria-label="Быстрая заявка — Свеча зажигания NGK" hidden>Быстрая заявка</button>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product-id="wiper-blades">
+        <picture>
+          <source type="image/webp" srcset="images/products/wiper-blades-320.webp 320w, images/products/wiper-blades-480.webp 480w, images/products/wiper-blades-720.webp 720w" sizes="(min-width: 1248px) 296px, (min-width: 1024px) calc((100vw - 22rem) / 2), (min-width: 768px) calc((100vw - 4.25rem) / 2), calc(100vw - 2rem)">
+          <img class="product-card__image" src="images/products/wiper-blades-480.jpg" width="480" height="360" alt="Две чёрные щётки стеклоочистителя" loading="lazy" decoding="async">
+        </picture>
+        <div class="product-card__body">
+          <p class="eyebrow">Стеклоочистители</p>
+          <h3 class="product-card__title"><a href="product.html?id=wiper-blades">Щётки стеклоочистителя Bosch Aerotwin</a></h3>
+          <p class="product-card__description">Щётки стеклоочистителя удаляют воду и загрязнения с лобового стекла, помогая сохранять хорошую видимость.</p>
+          <p class="product-card__article">Артикул A863S</p>
+          <p class="product-card__price">2 185 ₽ <del class="old-price">2 300 ₽</del></p>
+          <div class="button-row">
+            <button class="button button--secondary" type="button" data-quick-order="wiper-blades" aria-label="Быстрая заявка — Щётки стеклоочистителя Bosch Aerotwin" hidden>Быстрая заявка</button>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product-id="air-filter">
+        <picture>
+          <source type="image/webp" srcset="images/products/air-filter-320.webp 320w, images/products/air-filter-480.webp 480w, images/products/air-filter-720.webp 720w" sizes="(min-width: 1248px) 296px, (min-width: 1024px) calc((100vw - 22rem) / 2), (min-width: 768px) calc((100vw - 4.25rem) / 2), calc(100vw - 2rem)">
+          <img class="product-card__image" src="images/products/air-filter-480.jpg" width="480" height="360" alt="Прямоугольный воздушный фильтр с жёлтыми складками" loading="lazy" decoding="async">
+        </picture>
+        <div class="product-card__body">
+          <p class="eyebrow">Фильтры</p>
+          <h3 class="product-card__title"><a href="product.html?id=air-filter">Воздушный фильтр MANN-FILTER</a></h3>
+          <p class="product-card__description">Воздушный фильтр очищает поступающий в двигатель воздух от пыли и других загрязнений.</p>
+          <p class="product-card__article">Артикул C 30 005</p>
+          <p class="product-card__price">1 200 ₽</p>
+          <div class="button-row">
+            <span class="field-hint">Нет в наличии</span>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product-id="engine-oil">
+        <picture>
+          <source type="image/webp" srcset="images/products/engine-oil-320.webp 320w, images/products/engine-oil-480.webp 480w, images/products/engine-oil-720.webp 720w" sizes="(min-width: 1248px) 296px, (min-width: 1024px) calc((100vw - 22rem) / 2), (min-width: 768px) calc((100vw - 4.25rem) / 2), calc(100vw - 2rem)">
+          <img class="product-card__image" src="images/products/engine-oil-480.jpg" width="480" height="360" alt="Канистра моторного масла Castrol GTX с красной крышкой" loading="lazy" decoding="async">
+        </picture>
+        <div class="product-card__body">
+          <p class="eyebrow">Масла и жидкости</p>
+          <h3 class="product-card__title"><a href="product.html?id=engine-oil">Моторное масло LIQUI MOLY Top Tec 4200</a></h3>
+          <p class="product-card__description">Моторное масло предназначено для двигателей, которым подходят его вязкость и необходимые допуски.</p>
+          <p class="product-card__article">Артикул Top Tec 4200</p>
+          <p class="product-card__price">5 500 ₽</p>
+          <div class="button-row">
+            <button class="button button--secondary" type="button" data-quick-order="engine-oil" aria-label="Быстрая заявка — Моторное масло LIQUI MOLY Top Tec 4200" hidden>Быстрая заявка</button>
+          </div>
+        </div>
+      </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <section>
+        <a class="footer-brand" href="index.html"><span class="footer-mark">R</span><span>ГАРАЖ №7</span></a>
+        <p class="footer-description">Индивидуальный подход к автомобильному стилю. Создаём проекты, которые выделяются на дороге.</p>
+      </section>
+      <section>
+        <h2 class="footer-title">Навигация</h2>
+        <nav class="footer-navigation" aria-label="Навигация в подвале">
+          <a href="index.html">Главная</a><a href="catalog.html">Каталог</a>
+          <a href="catalog-motor.html">Мотор</a><a href="catalog-suspension.html">Подвеска</a>
+          <a href="catalog-body.html">Кузов</a><a href="contacts.html">О нас</a>
+          <a href="compare.html">Сравнение</a><a href="order.html">Заявка</a>
+        </nav>
+      </section>
+      <section>
+        <h2 class="footer-title">Контакты</h2>
+        <ul class="footer-contacts">
+          <li><span class="footer-contact-label">Адрес</span><span>Новомещерский проезд, 5с1</span></li>
+          <li><span class="footer-contact-label">Телефон</span><a href="tel:+79037935774">+7 (903) 793-57-74</a></li>
+          <li><span class="footer-contact-label">Режим работы</span><span>Ежедневно с 08:00 до 20:00</span></li>
+          <li><span class="footer-contact-label">Email</span><a href="mailto:info@redline-motorworks.ru">info@redline-motorworks.ru</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="container footer-bottom"><p>© 2026 ГАРАЖ №7. Все права защищены.</p></div>
+  </footer>
+
+  <dialog id="compare-dialog" class="compare-dialog" aria-labelledby="compare-title">
+    <h2 id="compare-title">Сравнение запчастей</h2>
+    <div class="table-wrapper" role="region" tabindex="0" aria-labelledby="compare-title">
+      <table class="compare-table" id="compare-table">
+        <caption>Сравнение цен, наличия и технических характеристик. На узком экране прокрутите таблицу.</caption>
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <form method="dialog">
+      <button class="button" type="submit" autofocus>Закрыть</button>
+    </form>
+  </dialog>
+
+  <dialog id="order-dialog" aria-labelledby="order-dialog-title">
+    <h2 id="order-dialog-title">Быстрая заявка</h2>
+    <p id="quick-product"></p>
+    <form id="quick-form" class="order-form">
+      <div class="form-field">
+        <label for="quick-name">Имя</label>
+        <input id="quick-name" name="name" autocomplete="given-name" minlength="2" maxlength="100" required autofocus>
+      </div>
+      <div class="form-field">
+        <label for="quick-email">Электронная почта</label>
+        <input id="quick-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <label class="check-label">
+        <input type="checkbox" name="consent" required>
+        Согласен на обработку данных в учебной форме
+      </label>
+      <div class="button-row">
+        <button class="button" type="submit">Подтвердить</button>
+        <button class="button button--secondary" type="button" data-close-order>Закрыть</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

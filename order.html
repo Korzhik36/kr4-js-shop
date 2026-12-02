@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Форма учебной заявки на автозапчасти или консультацию.">
+  <title>Заявка — Гараж №7</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/theme-redline.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/pricing.js" defer></script>
+  <script src="js/order.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link button" href="#main-content">К основному содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="index.html">Гараж №7</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="order.html" aria-current="page">Заявка</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="container" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Заявка</span>
+    </nav>
+    <div class="page-heading">
+      <h1>Оформление заявки</h1>
+      <p>Выберите автозапчасть или консультацию. Поля со звёздочкой обязательны.</p>
+    </div>
+    <div class="order-layout">
+      <section class="order-panel">
+        <h2>Ваши данные</h2>
+        <p>Демонстрационная форма проверяет поля в браузере.</p>
+        <form id="checkout-form" class="checkout-form" method="post">
+          <div class="checkout-form__grid">
+            <div class="form-field">
+              <label for="customer-name">Имя и фамилия *</label>
+              <input id="customer-name" name="customer-name" autocomplete="name" minlength="2" maxlength="100" aria-describedby="name-hint" required>
+              <span class="field-hint" id="name-hint">Не менее двух символов</span>
+            </div>
+            <div class="form-field">
+              <label for="customer-email">Электронная почта *</label>
+              <input id="customer-email" name="customer-email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="customer-phone">Телефон *</label>
+              <input id="customer-phone" name="customer-phone" type="tel" autocomplete="tel" placeholder="+7 (900) 123-45-67" aria-describedby="phone-hint" required>
+              <span class="field-hint" id="phone-hint">Например, +7 (900) 123-45-67</span>
+            </div>
+            <div class="form-field">
+              <label for="customer-date">Желаемая дата связи</label>
+              <input id="customer-date" name="customer-date" type="date">
+            </div>
+            <div class="form-field form-field--full">
+              <label for="customer-product">Запчасть или консультация *</label>
+              <select id="customer-product" name="customer-product" required>
+                <option value="">Выберите товар</option>
+              <option value="brake-disc">Тормозной диск Bosch</option>
+              <option value="oil-filter">Масляный фильтр MANN-FILTER</option>
+              <option value="spark-plug">Свеча зажигания NGK</option>
+              <option value="wiper-blades">Щётки стеклоочистителя Bosch Aerotwin</option>
+              <option value="air-filter" disabled>Воздушный фильтр MANN-FILTER (нет в наличии)</option>
+              <option value="engine-oil">Моторное масло LIQUI MOLY Top Tec 4200</option>
+                <option value="consultation">Консультация по подбору запчастей</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="customer-topic">Тема обращения</label>
+              <select id="customer-topic" name="customer-topic">
+                <option>Заказ товара</option><option>Совместимость</option><option>Гарантия</option><option>Другое</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="customer-comment">Комментарий</label>
+              <textarea id="customer-comment" name="customer-comment" rows="4" maxlength="1000" aria-describedby="comment-hint"></textarea>
+              <span class="field-hint" id="comment-hint">До 1000 символов</span>
+            </div>
+          </div>
+          <fieldset id="order-calculator" class="calculator" hidden>
+            <legend>Стоимость заявки</legend>
+            <div class="checkout-form__grid">
+              <div class="form-field">
+                <label for="order-quantity">Количество</label>
+                <input id="order-quantity" name="quantity" type="number" value="1" inputmode="numeric" min="1" max="20" step="1" required disabled>
+              </div>
+              <div class="form-field">
+                <label for="order-delivery">Получение</label>
+                <select id="order-delivery" name="delivery" disabled>
+                  <option value="pickup">Самовывоз</option>
+                  <option value="courier">Курьерская доставка</option>
+                </select>
+              </div>
+            </div>
+            <p class="field-hint">Курьерская доставка — 350 ₽. От 5 000 ₽ за товары со скидкой, доставка бесплатная.</p>
+            <dl>
+              <dt>Товары со скидкой</dt><dd id="order-subtotal">—</dd>
+              <dt>Доставка</dt><dd id="order-delivery-price">—</dd>
+              <dt>Итого</dt><dd><output id="order-total" for="customer-product order-quantity order-delivery">—</output></dd>
+            </dl>
+          </fieldset>
+          <div class="checkout-form__consent">
+            <input type="checkbox" id="customer-consent" name="customer-consent" required>
+            <label for="customer-consent">Согласен на обработку указанных данных в учебной форме *</label>
+          </div>
+          <div><button class="button" type="submit" disabled>Подтвердить заявку</button></div>
+          <noscript><p>Для заполнения заявки включите JavaScript.</p></noscript>
+          <p id="checkout-message" class="notice" role="status"></p>
+        </form>
+      </section>
+      <aside class="order-summary">
+        <h2>Перед оформлением</h2>
+        <p>Сверьте артикул с каталогом производителя. Для уточнения совместимости укажите марку, модель и год выпуска автомобиля в комментарии.</p>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <section>
+        <a class="footer-brand" href="index.html"><span class="footer-mark">R</span><span>ГАРАЖ №7</span></a>
+        <p class="footer-description">Индивидуальный подход к автомобильному стилю. Создаём проекты, которые выделяются на дороге.</p>
+      </section>
+      <section>
+        <h2 class="footer-title">Навигация</h2>
+        <nav class="footer-navigation" aria-label="Навигация в подвале">
+          <a href="index.html">Главная</a><a href="catalog.html">Каталог</a>
+          <a href="catalog-motor.html">Мотор</a><a href="catalog-suspension.html">Подвеска</a>
+          <a href="catalog-body.html">Кузов</a><a href="contacts.html">О нас</a>
+          <a href="compare.html">Сравнение</a><a href="order.html">Заявка</a>
+        </nav>
+      </section>
+      <section>
+        <h2 class="footer-title">Контакты</h2>
+        <ul class="footer-contacts">
+          <li><span class="footer-contact-label">Адрес</span><span>Новомещерский проезд, 5с1</span></li>
+          <li><span class="footer-contact-label">Телефон</span><a href="tel:+79037935774">+7 (903) 793-57-74</a></li>
+          <li><span class="footer-contact-label">Режим работы</span><span>Ежедневно с 08:00 до 20:00</span></li>
+          <li><span class="footer-contact-label">Email</span><a href="mailto:info@redline-motorworks.ru">info@redline-motorworks.ru</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="container footer-bottom"><p>© 2026 ГАРАЖ №7. Все права защищены.</p></div>
+  </footer>
+</body>
+</html>
