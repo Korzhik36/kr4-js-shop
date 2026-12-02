@@ -3,13 +3,21 @@
 <meta name="description" content="Запчасти для подвески интернет-магазина Гараж №7.">
 <title>Запчасти для подвески — Гараж №7</title>
 <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/theme-redline.css">
+
+  <link rel="stylesheet" href="css/react-features.css">
+  <script src="js/theme-init.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/pricing.js" defer></script>
+  <script src="vendor/react-runtime.js" defer></script>
+  <script src="js/react-features.js" defer></script>
 </head><body id="top"><a class="skip-link button" href="#main-content">К основному содержимому</a>
-<header class="site-header"><div class="container site-header__inner"><a class="site-logo" href="index.html">Гараж №7</a><nav class="site-nav" aria-label="Основная навигация"><ul class="site-nav__list"><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Все запчасти</a></li><li><a href="catalog-motor.html">Мотор</a></li><li><a href="catalog-suspension.html" aria-current="page">Подвеска</a></li><li><a href="catalog-body.html">Кузов</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav></div></header>
+<header class="site-header"><div class="container site-header__inner"><a class="site-logo" href="index.html">Гараж №7</a><nav class="site-nav" aria-label="Основная навигация"><ul class="site-nav__list"><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Все запчасти</a></li><li><a href="catalog-motor.html">Мотор</a></li><li><a href="catalog-suspension.html" aria-current="page">Подвеска</a></li><li><a href="catalog-body.html">Кузов</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav></div><div class="container g7-toolbar" id="g7-toolbar"></div>
+</header>
 <main id="main-content" class="container" tabindex="-1">    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><a href="catalog.html">Каталог</a><span aria-hidden="true">/</span><span aria-current="page">Подвеска</span></nav>
     <header class="page-heading"><p class="eyebrow">КАТАЛОГ / ПОДВЕСКА</p><h1>Запчасти для подвески</h1><p>Подобрали позиции для проектов с характером. Фото показывают автомобильные проекты Redline.</p></header>
     <nav class="button-row section" aria-label="Разделы каталога"><a class="button button--secondary" href="catalog-motor.html">Мотор</a><a class="button button--secondary" href="catalog-suspension.html">Подвеска</a><a class="button button--secondary" href="catalog-body.html">Кузов</a></nav>
     <section class="products-grid section" aria-label="Подвеска">
-      <article class="product-card">
+      <article class="product-card" data-product-id="suspension-bc">
         <picture><source type="image/webp" srcset="images/products/suspension-bc-320.webp 320w, images/products/suspension-bc-480.webp 480w, images/products/suspension-bc-720.webp 720w" sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 100vw">
           <img class="product-card__image" src="images/products/suspension-bc-480.jpg" width="480" height="360" loading="lazy" alt="Доработанный Nissan Skyline с настроенной подвеской">
         </picture>
@@ -20,18 +28,18 @@
           <a class="button button--secondary" href="product.html?id=suspension-bc">Подробнее</a>
         </div>
       </article>
-      <article class="product-card">
+      <article class="product-card" data-product-id="suspension-tein">
         <picture><source type="image/webp" srcset="images/products/suspension-tein-320.webp 320w, images/products/suspension-tein-480.webp 480w, images/products/suspension-tein-720.webp 720w" sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 100vw">
           <img class="product-card__image" src="images/products/suspension-tein-480.jpg" width="480" height="360" loading="lazy" alt="Тюнингованная Mazda RX-7">
         </picture>
         <div class="product-card__body">
           <p class="eyebrow">Подвеска</p><h2 class="product-card__title"><a href="product.html?id=suspension-tein">Амортизаторы Flex Z</a></h2>
           <p class="product-card__description">Комплект подвески для настройки управляемости и высоты посадки автомобиля.</p><p class="product-card__article">Артикул TEIN-FLEX-Z</p>
-          <p class="product-card__price">73,500 ₽</p>
+          <p class="product-card__price">67 620 ₽ <del class="old-price">73 500 ₽</del></p>
           <a class="button button--secondary" href="product.html?id=suspension-tein">Подробнее</a>
         </div>
       </article>
-      <article class="product-card">
+      <article class="product-card" data-product-id="suspension-wheels">
         <picture><source type="image/webp" srcset="images/products/suspension-wheels-320.webp 320w, images/products/suspension-wheels-480.webp 480w, images/products/suspension-wheels-720.webp 720w" sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 100vw">
           <img class="product-card__image" src="images/products/suspension-wheels-480.jpg" width="480" height="360" loading="lazy" alt="Тюнингованная Honda Prelude на подобранных колёсах">
         </picture>
@@ -55,7 +63,7 @@
           <a href="index.html">Главная</a><a href="catalog.html">Каталог</a>
           <a href="catalog-motor.html">Мотор</a><a href="catalog-suspension.html">Подвеска</a>
           <a href="catalog-body.html">Кузов</a><a href="contacts.html">О нас</a>
-          <a href="compare.html">Сравнение</a><a href="order.html">Заявка</a>
+          <a href="catalog.html#catalog-tools">Сравнение</a><a href="order.html">Заявка</a>
         </nav>
       </section>
       <section>

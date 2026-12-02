@@ -27,6 +27,7 @@ quickOrderDialog.addEventListener('close', () => {
 quickOrderForm.addEventListener('submit', (event) => {
   event.preventDefault();
   const product = getProductById(quickOrderTrigger.dataset.quickOrder);
+  window.dispatchEvent(new CustomEvent('g7:order', { detail: { items: [{ id: quickOrderTrigger.dataset.quickOrder, qty: 1 }], shipping: 0, kind: 'Быстрая заявка' } }));
   quickOrderDialog.close();
   quickOrderStatus.textContent = `Учебная заявка на товар «${product.title}» подтверждена в браузере.`;
 });

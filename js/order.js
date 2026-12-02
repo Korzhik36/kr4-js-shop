@@ -28,6 +28,14 @@ checkout.addEventListener('submit', (event) => {
   validateContactFields();
   if (!checkout.reportValidity()) return;
 
+  const item = getProductById(chosenProduct.value);
+  if (item?.isAvailable) {
+    const subtotal = calculateFinalPrice(item.price, item.discountPercent) * quantity.valueAsNumber;
+    const shipping = delivery.value === 'courier' && subtotal < freeDeliveryThreshold ? deliveryFee : 0;
+    window.dispatchEvent(new CustomEvent('g7:order', { detail: { items: [{ id: chosenProduct.value, qty: quantity.valueAsNumber }], shipping, kind: 'Заявка' } }));
+  } else {
+    window.dispatchEvent(new CustomEvent('g7:order', { detail: { items: [], shipping: 0, kind: 'Консультация' } }));
+  }
   const selection = chosenProduct.selectedOptions[0].textContent;
   checkoutStatus.textContent = `Учебная заявка «${selection}» подтверждена в браузере.`;
 });
